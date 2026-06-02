@@ -1,16 +1,58 @@
 ## Hi there 👋
 
-<!--
-**Peter-Awuah/Peter-Awuah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<h1 align="center">Hi, I'm Peter Awuah</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+This project focused on security operations, Active Directory, and Microsoft Sentinel.
+</p>
+
+---
+
+## About Me
+
+Cybersecurity graduate and IT Analyst with enterprise experience in Microsoft M365 environments and a CompTIA Security+ certification. Passionate about defending modern infrastructures, I actively bridge theoretical knowledge and practical skills through hands-on home labs, threat hunting exercises, and real-world security projects.
+
+My current focus areas include:
+
+* Microsoft Sentinel
+* Active Directory Security
+* Kusto Query Language (KQL)
+* Security Monitoring
+* Incident Detection
+* Threat Investigation
+
+---
+
+## Current Projects
+
+### Microsoft Sentinel SOC Lab
+
+A home lab environment built to simulate security monitoring and incident detection workflows using Microsoft Sentinel and Active Directory.
+
+Key scenarios include:
+
+* Failed Authentication Detection
+* Privileged Group Membership Monitoring
+* Unauthorized File Share Access Detection
+
+---
+
+## Technologies
+
+* Microsoft Sentinel
+* Azure
+* Log Analytics Workspace
+* Active Directory
+* Entra ID
+* Windows Server
+* PowerShell
+* KQL
+
+---
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/peter-awuah-b957a3158)
+
+
