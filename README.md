@@ -4,7 +4,7 @@
 <h1 align="center">Hi, I'm Peter Awuah</h1>
 
 <p align="center">
-This project focused on security operations, Active Directory, and Microsoft Sentinel.
+This project focuses on security operations, Active Directory, and Microsoft Sentinel.
 </p>
 
 ---
@@ -19,8 +19,11 @@ My current focus areas include:
 * Active Directory Security
 * Kusto Query Language (KQL)
 * Security Monitoring
-* Incident Detection
+* Incident Detection and Response
 * Threat Investigation
+* IAM
+* Endpoint and Device Management
+* Compliance
 
 ---
 
